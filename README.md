@@ -1,75 +1,65 @@
-# Nuxt Minimal Starter
+# Gutiérrez & Asociados - Sitio Web
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+Este es un proyecto web desarrollado con **Nuxt 3**, **Vue 3** y **Pinia**, enfocado en ofrecer servicios de consultoría contable, fiscal y atracción de talento, destacando un diseño moderno y atractivo basado en **Glassmorphism**.
 
-## Setup
+## Tecnologías Principales
 
-Make sure to install dependencies:
+- **[Nuxt 3](https://nuxt.com/)**: Framework de Vue.js para renderizado del lado del servidor (SSR) y generación de sitios estáticos (SSG).
+- **[Vue 3](https://vuejs.org/)**: Framework progresivo para construir interfaces de usuario.
+- **[Pinia](https://pinia.vuejs.org/)**: Manejador de estado intuitivo, flexible y ligero para Vue.
+- **[Lucide Icons](https://lucide.dev/)**: Conjunto de íconos limpios y modernos.
+- **CSS Vanilla (Glassmorphism)**: Estilos y efectos de cristal utilizando variables, variables CSS, gradientes y `backdrop-filter`.
+
+## Requisitos Previos
+
+- [Node.js](https://nodejs.org/es/) (v18 o superior)
+- npm o yarn
+
+## Instalación
+
+1. Clona este repositorio o descarga los archivos.
+2. Abre una terminal en la raíz del proyecto.
+3. Instala las dependencias:
 
 ```bash
-# npm
 npm install
-
-# pnpm
-pnpm install
-
-# yarn
-yarn install
-
-# bun
-bun install
 ```
 
-## Development Server
+## Entorno de Desarrollo
 
-Start the development server on `http://localhost:3000`:
+Para iniciar el servidor de desarrollo local, ejecuta:
 
 ```bash
-# npm
 npm run dev
-
-# pnpm
-pnpm dev
-
-# yarn
-yarn dev
-
-# bun
-bun run dev
 ```
 
-## Production
+El servidor estará disponible de forma predeterminada en el puerto `3025` según la configuración actual (`http://localhost:3025`).
 
-Build the application for production:
+## Scripts Disponibles
 
-```bash
-# npm
-npm run build
+En el archivo `package.json`, tienes los siguientes comandos:
 
-# pnpm
-pnpm build
+- `npm run dev`: Inicia el servidor de desarrollo en modo watch.
+- `npm run build`: Construye la aplicación para producción.
+- `npm run generate`: Genera las rutas estáticas para despliegue (SSG).
+- `npm run preview`: Sirve localmente la aplicación compilada (útil para probar el build de producción).
 
-# yarn
-yarn build
+## Estructura del Proyecto
 
-# bun
-bun run build
-```
+- `components/`: Contiene todos los componentes reutilizables de Vue (Navbar, HeroSection, ServicesSection, Footer, etc.).
+- `stores/`: Contiene los archivos de estado de Pinia (por ejemplo, lógica del cotizador).
+- `pages/`: Contiene las rutas y páginas de la aplicación.
+- `assets/` y `public/`: Directorios para almacenar estilos globales, imágenes y otros recursos estáticos.
 
-Locally preview production build:
+## Diseño y Estilos
 
-```bash
-# npm
-npm run preview
+El diseño hace uso de:
+- Gradientes suaves y paleta de colores corporativa (blanco, gris carbón, ámbar, tonos de café).
+- Elementos translúcidos mediante `backdrop-filter: blur(16px)`.
+- Tipografía moderna y responsive.
 
-# pnpm
-pnpm preview
+## Personalización
 
-# yarn
-yarn preview
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+Para cambiar el logo, imágenes o textos principales:
+1. Modifica los archivos en `components/`.
+2. Las imágenes de fondo y assets visuales pueden actualizarse reemplazando los enlaces o archivos locales según sea el caso.
