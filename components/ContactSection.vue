@@ -12,7 +12,7 @@
           </div>
 
           <h2 class="contact-panel-title">
-            Inicia tu Asesoría <span class="text-gradient">con Luce Gutiérrez</span>
+            Inicia tu Asesoría <span class="text-gradient">con [Tu Nombre]</span>
           </h2>
           <p class="contact-panel-desc">
             Cuéntanos sobre tu negocio o el personal que requieres contratar. Recibe un diagnóstico preliminar sin compromiso.
@@ -41,7 +41,7 @@
               </div>
               <div class="contact-card-info">
                 <span class="contact-card-label">Correo Electrónico</span>
-                <strong class="contact-card-val">contacto@gutierrezyasociados.mx</strong>
+                <strong class="contact-card-val">contacto@tumarca.mx</strong>
               </div>
             </div>
 
@@ -155,7 +155,7 @@ const form = reactive({
 const handleSubmit = async () => {
   isSubmitting.value = true
   
-  const text = `Hola Luce Gutiérrez, mi nombre es *${form.name}*.\n` +
+  const text = `Hola [Tu Nombre], mi nombre es *${form.name}*.\n` +
     `Teléfono: ${form.phone}\n` +
     `Correo: ${form.email}\n` +
     `Servicio de interés: ${form.service}\n` +

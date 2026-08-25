@@ -16,7 +16,7 @@ export default defineNuxtConfig({
 
   app: {
     head: {
-      title: 'Gutiérrez & Asociados | Consultoría Contable, Fiscal y Atracción de Talento',
+      title: 'demo web',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1, maximum-scale=1' },

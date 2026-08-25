@@ -60,7 +60,7 @@
               <span>WhatsApp: +52 771 567 1179</span>
             </a>
             <div class="footer-contact-text">
-              <span>Luce Gutiérrez - Asesoría Directa</span>
+              <span>[Tu Nombre] - Asesoría Directa</span>
             </div>
             <div class="footer-contact-text">
               <span>Horario: Lunes a Viernes 9:00 a 19:00 hrs</span>
@@ -72,7 +72,7 @@
       <!-- Footer Bottom -->
       <div class="footer-bottom">
         <p class="copyright">
-          &copy; {{ new Date().getFullYear() }} <strong>Gutiérrez & Asociados</strong>. Todos los derechos reservados.
+          &copy; {{ new Date().getFullYear() }} <strong>Tu Marca</strong>. Todos los derechos reservados.
         </p>
         <div class="footer-legal-links">
           <a href="#contacto">Aviso de Privacidad</a>

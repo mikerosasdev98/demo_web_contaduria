@@ -128,7 +128,7 @@ const faqs = [
   },
   {
     question: '¿Cómo nos comunicamos mes a mes?',
-    answer: 'Tienes atención directa con Luce Gutiérrez y tu consultor asignado por WhatsApp, correo y llamadas, con reportes puntuales los primeros días de cada mes.'
+    answer: 'Tienes atención directa con [Tu Nombre] y tu consultor asignado por WhatsApp, correo y llamadas, con reportes puntuales los primeros días de cada mes.'
   },
   {
     question: '¿Emiten factura por sus honorarios de consultoría?',
