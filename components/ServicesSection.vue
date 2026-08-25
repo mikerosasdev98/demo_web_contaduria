@@ -186,7 +186,7 @@ const services = [
     categoryName: 'RESICO & Personas Físicas',
     title: 'Asesoría y Consultoría para RESICO',
     description: 'Especialistas en personas físicas para que aproveches las tasas mínimas de RESICO del 1% al 2.5% sin contingencias.',
-    image: 'https://images.unsplash.com/photo-1556761175-5973dc0f32b7?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80',
     features: [
       'Cálculo de tasas reducidas RESICO',
       'Emisión correcta de facturas electrónicas',
