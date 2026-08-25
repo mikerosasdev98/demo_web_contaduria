@@ -325,7 +325,7 @@ onUnmounted(() => {
 }
 
 @media (max-width: 1150px) {
-  .nav-links, .d-none-mobile {
+  .nav-links, .d-none-mobile, .nav-btn-pill {
     display: none;
   }
   .mobile-toggle {

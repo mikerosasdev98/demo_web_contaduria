@@ -130,7 +130,7 @@ const services = [
     categoryName: 'Consultoría Contable & SAT',
     title: 'Consultoría Contable y Declaraciones SAT',
     description: 'Gestión mensual completa de tus números, conciliación de cuentas y presentación puntual de declaraciones ante el SAT para evitar multas.',
-    image: 'https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=80',
     features: [
       'Declaraciones mensuales y anuales (ISR, IVA, DIOT)',
       'Contabilidad electrónica conforme anexo 24 SAT',
@@ -144,7 +144,7 @@ const services = [
     categoryName: 'Contratación & Reclutamiento',
     title: 'Atracción, Selección y Contratación de Personal',
     description: 'Proceso integral de búsqueda, filtrado de candidatos, entrevistas por competencias y elaboración de contratos conforme a la LFT.',
-    image: 'https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=80',
     features: [
       'Perfilación del puesto y difusión en bolsas especializadas',
       'Entrevistas y validación de referencias laborales',
@@ -158,7 +158,7 @@ const services = [
     categoryName: 'Nóminas & IMSS',
     title: 'Maquila y Timbrado de Nóminas CFDI 4.0',
     description: 'Cálculo exacto de salarios, retenciones, cuotas IMSS y timbrado de recibos digitales con validez oficial.',
-    image: 'https://images.unsplash.com/photo-1450133064473-71024230f91b?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1554224154-26032ffc0d07?auto=format&fit=crop&w=800&q=80',
     features: [
       'Timbrado de recibos de nómina CFDI 4.0',
       'Movimientos en IDSE (Altas, bajas y modificaciones)',
@@ -172,7 +172,7 @@ const services = [
     categoryName: 'Blindaje Fiscal',
     title: 'Consultoría y Blindaje Fiscal Preventivo',
     description: 'Diagnóstico profundo para eliminar riesgos tributarios, atender aclaraciones del SAT y optimizar tus deducciones.',
-    image: 'https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=800&q=80',
     features: [
       'Opinión de cumplimiento positiva (32-D SAT)',
       'Atención a auditorías y requerimientos fiscales',
@@ -186,7 +186,7 @@ const services = [
     categoryName: 'RESICO & Personas Físicas',
     title: 'Asesoría y Consultoría para RESICO',
     description: 'Especialistas en personas físicas para que aproveches las tasas mínimas de RESICO del 1% al 2.5% sin contingencias.',
-    image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1556761175-5973dc0f32b7?auto=format&fit=crop&w=800&q=80',
     features: [
       'Cálculo de tasas reducidas RESICO',
       'Emisión correcta de facturas electrónicas',
